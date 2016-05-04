@@ -1,0 +1,1 @@
+* [Security Analysis of Emerging Smart Home Applications](https://iotsecurity.eecs.umich.edu/img/Paper27_CameraReady_SmartThings_Revised_IEEEGen.pdf)
